@@ -8,17 +8,15 @@ namespace ofset {
 
 // --- версия игры ---
 constexpr char module_name[] = "libunity.so";
-constexpr char game_version[] = "1.1.0";
-constexpr std::uint32_t build = 203982;
-constexpr std::int32_t environment_version = 1101;
+constexpr char game_version[] = "1.2.0";
 
-// --- TypeInfo слоты: RVA от базы libunity.so (dump 1.1.0) ---
+// --- TypeInfo слоты: RVA от базы libunity.so (dump 1.2.0) ---
 namespace typeinfo {
-constexpr std::uint64_t bolt_player_api = 0x0CD1F068;
-constexpr std::uint64_t facebook_auth_request = 0x0CD21C40;
-constexpr std::uint64_t verification = 0x0CD2C620;
-constexpr std::uint64_t app_verification = 0x0CD1E050;
-constexpr std::uint64_t app_check_tokens = 0x0CD1DFB0;
+constexpr std::uint64_t bolt_player_api = 0x0D030940;
+constexpr std::uint64_t facebook_auth_request = 0x0D0336E8;
+constexpr std::uint64_t verification = 0x0D03E470;
+constexpr std::uint64_t app_verification = 0x0D02F8B8;
+constexpr std::uint64_t app_check_tokens = 0x0D02F7E0;
 } // namespace typeinfo
 
 // --- имена классов, которые ищем/сверяем ---
@@ -43,53 +41,53 @@ constexpr char device_info_proto_full[] = "Axlebolt.Bolt.Protobuf.DeviceInfo";
 // --- Il2CppClass (LP64, sizeof = head_size) ---
 namespace il2cpp_class {
 constexpr std::uint64_t image = 0x00;
-constexpr std::uint64_t type_metadata_handle = 0x50;
-constexpr std::uint64_t namespaze = 0x90;
-constexpr std::uint64_t instance_size = 0x98;
-constexpr std::uint64_t method_count = 0xB2;
-constexpr std::uint64_t interface_count = 0xC8;
-constexpr std::uint64_t methods = 0xD0;
-constexpr std::uint64_t flags = 0xDC;
-constexpr std::uint64_t fields = 0xE0;
-constexpr std::uint64_t static_fields = 0xF8;
-constexpr std::uint64_t field_count = 0x100;
-constexpr std::uint64_t declaring_type = 0x110;
-constexpr std::uint64_t parent = 0x148;
-constexpr std::uint64_t implemented_interfaces = 0x150;
-constexpr std::uint64_t name = 0x188;
-constexpr std::uint64_t generic_class = 0x1A0;
+constexpr std::uint64_t type_metadata_handle = 0x68;
+constexpr std::uint64_t namespaze = 0x48;
+constexpr std::uint64_t instance_size = 0x80;
+constexpr std::uint64_t method_count = 0x182;
+constexpr std::uint64_t interface_count = 0x20;
+constexpr std::uint64_t methods = 0x188;
+constexpr std::uint64_t flags = 0x170;
+constexpr std::uint64_t fields = 0x58;
+constexpr std::uint64_t static_fields = 0x118;
+constexpr std::uint64_t field_count = 0x150;
+constexpr std::uint64_t declaring_type = 0x138;
+constexpr std::uint64_t parent = 0xE8;
+constexpr std::uint64_t implemented_interfaces = 0x108;
+constexpr std::uint64_t name = 0x60;
+constexpr std::uint64_t generic_class = 0xD0;
 constexpr std::uint64_t head_size = 0x1B0;
-constexpr std::uint64_t element_class = 0x10;
+constexpr std::uint64_t element_class = 0xE0;
 constexpr std::uint64_t static_fields_dump_size = 0x40;
 } // namespace il2cpp_class
 
 // --- FieldInfo ---
 namespace il2cpp_field {
-constexpr std::uint64_t name = 0x00;
-constexpr std::uint64_t token = 0x08;
-constexpr std::uint64_t parent = 0x10;
+constexpr std::uint64_t name = 0x08;
+constexpr std::uint64_t token = 0x14;
+constexpr std::uint64_t parent = 0x00;
 constexpr std::uint64_t type = 0x18;
-constexpr std::uint64_t offset = 0x20;
-constexpr std::uint64_t stride = 0x30;
+constexpr std::uint64_t offset = 0x10;
+constexpr std::uint64_t stride = 0x20;
 constexpr std::uint64_t name_candidates[] = {0x00, 0x08, 0x10, 0x18, 0x20};
-constexpr std::uint64_t offset_candidates[] = {0x18, 0x1C, 0x20, 0x24,
+constexpr std::uint64_t offset_candidates[] = {0x10, 0x18, 0x1C, 0x20, 0x24,
                                                0x28, 0x2C, 0x30, 0x34, 0x38};
 constexpr std::uint64_t stride_candidates[] = {0x20, 0x28, 0x30, 0x38, 0x40};
 } // namespace il2cpp_field
 
 // --- MethodInfo ---
 namespace il2cpp_method {
-constexpr std::uint64_t name = 0x30;
-constexpr std::uint64_t token = 0x1C;
-constexpr std::uint64_t params_count = 0x38;
-constexpr std::uint64_t method_pointer = 0x68;
+constexpr std::uint64_t name = 0x28;
+constexpr std::uint64_t token = 0x20;
+constexpr std::uint64_t params_count = 0x18;
+constexpr std::uint64_t method_pointer = 0x00;
 constexpr std::uint64_t size = 0x70;
 } // namespace il2cpp_method
 
 // --- Il2CppType (byval_arg) ---
 namespace il2cpp_type {
-constexpr std::uint64_t data = 0x00;
-constexpr std::uint64_t type_enum = 0x0A;
+constexpr std::uint64_t data = 0x08;
+constexpr std::uint64_t type_enum = 0x10;
 } // namespace il2cpp_type
 
 // --- любой managed-объект ---
